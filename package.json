@@ -1,0 +1,27 @@
+{
+  "name": "cinema-showdown",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cinema Showdown — Real-time multiplayer movie knowledge game powered by Letterboxd ratings",
+  "workspaces": [
+    "packages/shared",
+    "apps/server",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "npm --workspace=@cinema-showdown/shared run build && concurrently -n server,web -c green,yellow \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:server": "npm --workspace=@cinema-showdown/server run dev",
+    "dev:web": "npm --workspace=@cinema-showdown/web run dev",
+    "build": "npm --workspace=@cinema-showdown/shared run build && npm --workspace=@cinema-showdown/web run build && npm --workspace=@cinema-showdown/server run build",
+    "typecheck": "npm --workspace=@cinema-showdown/shared run build && npm --workspace=@cinema-showdown/server run typecheck && npm --workspace=@cinema-showdown/web run typecheck",
+    "test": "npm --workspace=@cinema-showdown/server run test",
+    "start": "node apps/server/dist/index.js",
+    "data:build": "python3 scripts/data-pipeline/build_catalog.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

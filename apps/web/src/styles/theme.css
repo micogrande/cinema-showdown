@@ -1,0 +1,365 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Cinema Showdown — Dark Cinematic Design System (Tailwind CSS v4)
+   Inspired by Letterboxd & Criterion Collection screening rooms.
+   ========================================================================== */
+
+@theme {
+  /* Canvas & Surfaces */
+  --color-cinema-bg: #0b0e14;
+  --color-cinema-surface: #131822;
+  --color-cinema-elevated: #1a2130;
+  --color-cinema-border: rgba(255, 255, 255, 0.08);
+  --color-cinema-border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Ink & Typography */
+  --color-ink-primary: #f3f5f8;
+  --color-ink-secondary: #9aa6ba;
+  --color-ink-muted: #647187;
+
+  /* Brand & Semantic Accents */
+  --color-lb-green: #00e054;
+  --color-lb-green-dim: #00b844;
+  --color-lb-orange: #ff8000;
+  --color-lb-orange-dim: #e06d00;
+  --color-lb-gold: #f5b942;
+  --color-lb-danger: #ef4444;
+
+  /* Font Stacks */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Motion Curves */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   Base Document Styles & Accessibility
+   ========================================================================== */
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--color-cinema-bg);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scrollbar-color: rgba(154, 166, 186, 0.28) transparent;
+    scrollbar-width: thin;
+  }
+
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    background-color: var(--color-cinema-bg);
+    color: var(--color-ink-primary);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-optical-sizing: auto;
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: rgba(0, 224, 84, 0.24);
+    color: var(--color-ink-primary);
+  }
+
+  /* Accessible keyboard focus rings across interactive elements */
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-lb-green);
+    outline-offset: 2px;
+  }
+
+  /* Crisp dark-surface scrollbars (WebKit / Chromium) */
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: rgba(154, 166, 186, 0.22);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(154, 166, 186, 0.4);
+  }
+}
+
+/* ==========================================================================
+   Cinematic Stage Backdrop & Tactile Surfaces
+   ========================================================================== */
+
+@layer components {
+  /* Screening-room ambient backdrop: subtle overhead projector spotlight falloff
+     and soft peripheral theater vignette (zero grids, zero purple). */
+  .cinema-stage-bg {
+    background-color: var(--color-cinema-bg);
+    background-image:
+      radial-gradient(
+        ellipse 78% 48% at 50% -10%,
+        rgba(243, 236, 220, 0.055) 0%,
+        rgba(26, 33, 48, 0.28) 44%,
+        transparent 76%
+      ),
+      radial-gradient(
+        ellipse 105% 92% at 50% 42%,
+        transparent 54%,
+        rgba(4, 6, 10, 0.58) 100%
+      );
+    background-attachment: fixed;
+  }
+
+  /* Primary elevated screening-room card with top inner highlight and crisp hairline border */
+  .cinema-card {
+    background-color: var(--color-cinema-surface);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.024) 0%,
+      rgba(255, 255, 255, 0) 48%
+    );
+    border: 1px solid var(--color-cinema-border);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.06),
+      0 1px 2px rgba(0, 0, 0, 0.35),
+      0 14px 34px -14px rgba(0, 0, 0, 0.6);
+  }
+
+  /* Higher-elevation panel for dropdowns, modals, and active controls */
+  .cinema-card-elevated {
+    background-color: var(--color-cinema-elevated);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.036) 0%,
+      rgba(255, 255, 255, 0) 46%
+    );
+    border: 1px solid var(--color-cinema-border-strong);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      0 2px 8px rgba(0, 0, 0, 0.42),
+      0 22px 48px -18px rgba(0, 0, 0, 0.72);
+  }
+
+  /* Interactive card hover refinement without neon outlines */
+  .cinema-card-interactive {
+    transition:
+      background-color 160ms var(--ease-cinema),
+      border-color 160ms var(--ease-cinema),
+      transform 160ms var(--ease-cinema),
+      box-shadow 160ms var(--ease-cinema);
+  }
+
+  .cinema-card-interactive:hover {
+    background-color: #171d29;
+    border-color: var(--color-cinema-border-strong);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.09),
+      0 6px 18px -6px rgba(0, 0, 0, 0.55),
+      0 18px 38px -16px rgba(0, 0, 0, 0.68);
+  }
+
+  /* Compact scrollbar helper for movie search dropdowns and player lists */
+  .cinema-scrollbar {
+    scrollbar-color: rgba(154, 166, 186, 0.3) transparent;
+    scrollbar-width: thin;
+  }
+
+  .cinema-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .cinema-scrollbar::-webkit-scrollbar-thumb {
+    background-color: rgba(154, 166, 186, 0.28);
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    background-clip: content-box;
+  }
+}
+
+/* ==========================================================================
+   Typography & Alignment Utilities
+   ========================================================================== */
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "lnum" 1;
+  }
+
+  .cinema-focus-ring {
+    outline: none;
+  }
+
+  .cinema-focus-ring:focus-visible {
+    outline: 2px solid var(--color-lb-green);
+    outline-offset: 2px;
+  }
+}
+
+/* ==========================================================================
+   Cinematic Motion Keyframes & Animation Utilities
+   ========================================================================== */
+
+/* 1. Staggered reveal card rise + subtle 3D flip/scale settle */
+@keyframes cinema-reveal-card {
+  0% {
+    opacity: 0;
+    transform: perspective(900px) translateY(18px) rotateX(8deg) scale(0.965);
+  }
+  65% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(900px) translateY(0) rotateX(0deg) scale(1);
+  }
+}
+
+/* 2. Smooth horizontal rating bar fill */
+@keyframes cinema-rating-bar {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+/* 3. Final podium vertical rise */
+@keyframes cinema-podium-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(32px) scaleY(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+/* 4. Actor spotlight reveal fade-up */
+@keyframes cinema-spotlight-in {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+    filter: brightness(0.84);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: brightness(1);
+  }
+}
+
+/* 5. Final-5-seconds countdown urgency cadence */
+@keyframes cinema-timer-urgent {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  45% {
+    opacity: 0.78;
+    transform: scale(1.045);
+  }
+}
+
+/* 6. Option B invalid movie pick horizontal shake */
+@keyframes cinema-shake-error {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  18% {
+    transform: translateX(-6px);
+  }
+  36% {
+    transform: translateX(5px);
+  }
+  54% {
+    transform: translateX(-4px);
+  }
+  72% {
+    transform: translateX(3px);
+  }
+  86% {
+    transform: translateX(-1px);
+  }
+}
+
+@layer utilities {
+  .animate-reveal-card {
+    will-change: transform, opacity;
+    animation: cinema-reveal-card 560ms var(--ease-cinema) var(--reveal-delay, 0ms) both;
+  }
+
+  .animate-rating-bar {
+    transform-origin: left center;
+    will-change: transform;
+    animation: cinema-rating-bar 720ms var(--ease-cinema) var(--bar-delay, 120ms) both;
+    transition: width 720ms var(--ease-cinema);
+  }
+
+  .animate-podium-rise {
+    transform-origin: bottom center;
+    will-change: transform, opacity;
+    animation: cinema-podium-rise 680ms var(--ease-cinema) var(--podium-delay, 0ms) both;
+  }
+
+  .animate-spotlight-in {
+    will-change: transform, opacity;
+    animation: cinema-spotlight-in 520ms var(--ease-cinema) both;
+  }
+
+  .animate-timer-urgent {
+    animation: cinema-timer-urgent 1000ms cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  }
+
+  .animate-shake-error {
+    animation: cinema-shake-error 420ms cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion Accessibility Overrides
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-reveal-card,
+  .animate-rating-bar,
+  .animate-podium-rise,
+  .animate-spotlight-in,
+  .animate-timer-urgent,
+  .animate-shake-error {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}

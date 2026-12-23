@@ -1,0 +1,662 @@
+{
+  "generatedAt": "2026-12-23T06:49:13.776297Z",
+  "buildDurationSec": 3.93,
+  "catalogFileSizeMB": 8.9,
+  "metadata": {
+    "source": "Authentic Letterboxd ratings (pkchwy/letterboxd-all-movie-data MIT + codealchemist01/letterboxd-movies CC0) + Wikimedia Commons actor portraits",
+    "generatedAt": "2026-12-23T06:49:13.776297Z",
+    "movieCount": 12601,
+    "actorCount": 600,
+    "tierCounts": {
+      "easy": 200,
+      "medium": 200,
+      "hard": 200
+    },
+    "decades": [
+      1910,
+      1920,
+      1930,
+      1940,
+      1950,
+      1960,
+      1970,
+      1980,
+      1990,
+      2000,
+      2010,
+      2020
+    ],
+    "genres": [
+      "Action",
+      "Adventure",
+      "Animation",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Family",
+      "Fantasy",
+      "History",
+      "Horror",
+      "Music",
+      "Mystery",
+      "Romance",
+      "Science Fiction",
+      "Thriller",
+      "War",
+      "Western"
+    ],
+    "minRating": 0.86,
+    "maxRating": 4.69
+  },
+  "movieFilterAudit": {
+    "kept_exact": 12591,
+    "drop_not_feature_length": 1645,
+    "drop_unmatched_or_unrated": 731,
+    "drop_empty_cast": 5,
+    "drop_audited_tv_or_special": 59,
+    "drop_runtime_out_of_range": 327,
+    "drop_excluded_genre_b": 36,
+    "drop_title_pattern:\\bbo burnham\\b": 1,
+    "drop_excluded_genre_a": 801,
+    "drop_title_pattern:\\bover the garden wall\\b": 1,
+    "drop_title_pattern:\\bthe eras tour\\b": 1,
+    "drop_title_pattern:^national theatre live\\b": 3,
+    "kept_pm1_unambiguous": 8,
+    "drop_title_pattern:\\breputation stadium tour\\b": 1,
+    "drop_title_pattern:\\bcowboy bebop\\b": 1,
+    "drop_title_pattern:\\bworld tour\\b": 4,
+    "drop_title_pattern:\\bjohn mulaney\\b": 1,
+    "drop_title_pattern:\\battack on titan\\b": 7,
+    "drop_title_pattern:: the musical$": 5,
+    "kept_exact_strip_the": 2,
+    "drop_title_pattern:\\bprime premiere\\b": 1,
+    "drop_title_pattern:\\bchromatica ball\\b": 1,
+    "drop_title_pattern:^snl\\d+": 1,
+    "drop_title_pattern:^doctor who:": 2,
+    "drop_title_pattern:^cunk on\\b": 1,
+    "drop_title_pattern:\\bjames acaster\\b": 2,
+    "drop_no_standard_genre": 1,
+    "drop_music_only_concert": 2,
+    "drop_title_pattern:^eddie murphy (raw|delirious)$": 1,
+    "drop_title_pattern:\\blouis c\\.?k\\.?\\b": 1,
+    "drop_title_pattern:\\bvery potter musical\\b": 1,
+    "drop_title_pattern:^we will rock you$": 1,
+    "drop_title_pattern:\\blive at\\b": 1
+  },
+  "actorSelectionAudit": {
+    "totalEligibleCandidates": 4214,
+    "shortlistQueried": 650,
+    "verifiedPortraitsInShortlist": 649,
+    "selectedActorCount": 600,
+    "rejectedPortraitReasons": {
+      "not_found": 1
+    },
+    "rejectedPortraitSamples": [
+      [
+        "Megumi Hayashibara",
+        "not_found"
+      ]
+    ]
+  },
+  "decadeDistribution": {
+    "1910s": 5,
+    "1920s": 45,
+    "1930s": 132,
+    "1940s": 207,
+    "1950s": 337,
+    "1960s": 545,
+    "1970s": 743,
+    "1980s": 1114,
+    "1990s": 1475,
+    "2000s": 2206,
+    "2010s": 3332,
+    "2020s": 2460
+  },
+  "genreDistribution": {
+    "Drama": 6909,
+    "Comedy": 4236,
+    "Thriller": 3067,
+    "Romance": 2472,
+    "Action": 2207,
+    "Horror": 2113,
+    "Crime": 1896,
+    "Adventure": 1551,
+    "Science Fiction": 1265,
+    "Fantasy": 1235,
+    "Mystery": 1139,
+    "Family": 910,
+    "Animation": 655,
+    "History": 642,
+    "Music": 412,
+    "War": 388,
+    "Western": 197
+  },
+  "ratingDistribution": {
+    "< 2.00": 291,
+    "2.00 - 2.99": 3126,
+    "3.00 - 3.49": 3884,
+    "3.50 - 3.99": 4191,
+    "4.00 - 4.49": 1089,
+    ">= 4.50": 20
+  },
+  "actorFilmCountStats": {
+    "min": 10,
+    "median": 28,
+    "max": 82
+  },
+  "actorSpreadStats": {
+    "min": 0.94,
+    "median": 2.03,
+    "max": 3.27
+  },
+  "referenceFilmChecks": [
+    {
+      "title": "Parasite",
+      "year": 2019,
+      "found": true,
+      "rating": 4.54,
+      "runtime": 133,
+      "popularityRank": 1,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/2/6/4/0/6/426406-parasite-2019-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/parasite-2019/"
+    },
+    {
+      "title": "The Godfather",
+      "year": 1972,
+      "found": true,
+      "rating": 4.53,
+      "runtime": 175,
+      "popularityRank": 54,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/8/1/8/51818-the-godfather-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/the-godfather/"
+    },
+    {
+      "title": "Fight Club",
+      "year": 1999,
+      "found": true,
+      "rating": 4.27,
+      "runtime": 139,
+      "popularityRank": 4,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/5/6/8/51568-fight-club-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/fight-club/"
+    },
+    {
+      "title": "Jack and Jill",
+      "year": 2011,
+      "found": true,
+      "rating": 1.52,
+      "runtime": 91,
+      "popularityRank": 2927,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/7/6/0/1/57601-jack-and-jill-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/jack-and-jill/"
+    },
+    {
+      "title": "Come and See",
+      "year": 1985,
+      "found": true,
+      "rating": 4.62,
+      "runtime": 142,
+      "popularityRank": 477,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/3/6/1/9/2/36192-come-and-see-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/come-and-see/"
+    },
+    {
+      "title": "Harakiri",
+      "year": 1962,
+      "found": true,
+      "rating": 4.69,
+      "runtime": 135,
+      "popularityRank": 850,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/3/0/1/5/43015-harakiri-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/harakiri/"
+    },
+    {
+      "title": "Dragonball Evolution",
+      "year": 2009,
+      "found": true,
+      "rating": 0.86,
+      "runtime": 85,
+      "popularityRank": 5052,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/3/2/9/8/43298-dragonball-evolution-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/dragonball-evolution/"
+    },
+    {
+      "title": "Cats",
+      "year": 2019,
+      "found": true,
+      "rating": 1.26,
+      "runtime": 110,
+      "popularityRank": 2239,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/4/6/5/9/7/8/465978-cats-2019-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/cats-2019/"
+    },
+    {
+      "title": "Interstellar",
+      "year": 2014,
+      "found": true,
+      "rating": 4.42,
+      "runtime": 169,
+      "popularityRank": 3,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/1/1/7/6/2/1/117621-interstellar-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/interstellar/"
+    },
+    {
+      "title": "Barbie",
+      "year": 2023,
+      "found": true,
+      "rating": 3.76,
+      "runtime": 114,
+      "popularityRank": 2,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/2/7/7/0/6/4/277064-barbie-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/barbie/"
+    },
+    {
+      "title": "Gone with the Wind",
+      "year": 1939,
+      "found": true,
+      "rating": 3.85,
+      "runtime": 233,
+      "popularityRank": 1287,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/5/1/3/8/2/51382-gone-with-the-wind-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/gone-with-the-wind/"
+    },
+    {
+      "title": "Lawrence of Arabia",
+      "year": 1962,
+      "found": true,
+      "rating": 4.38,
+      "runtime": 228,
+      "popularityRank": 815,
+      "posterUrl": "https://a.ltrbxd.com/resized/film-poster/6/0/2/9/9/60299-lawrence-of-arabia-0-230-0-345-crop.jpg",
+      "letterboxdUrl": "https://letterboxd.com/film/lawrence-of-arabia/"
+    }
+  ],
+  "spotCheckSamples": {
+    "easy": [
+      {
+        "id": "a-robert-de-niro",
+        "name": "Robert De Niro",
+        "difficulty": "easy",
+        "notableEra": "1960s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg/330px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg",
+        "filmCount": 72,
+        "highestRating": 4.59,
+        "highestMovies": [
+          {
+            "title": "The Godfather Part II",
+            "year": 1974,
+            "rating": 4.59
+          }
+        ],
+        "lowestRating": 2.27,
+        "lowestMovies": [
+          {
+            "title": "The War with Grandpa",
+            "year": 2020,
+            "rating": 2.27
+          }
+        ],
+        "ratingSpread": 2.32
+      },
+      {
+        "id": "a-joaquin-phoenix",
+        "name": "Joaquin Phoenix",
+        "difficulty": "easy",
+        "notableEra": "1980s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Joaquin_Phoenix-64908_%28cropped%29.jpg/330px-Joaquin_Phoenix-64908_%28cropped%29.jpg",
+        "filmCount": 33,
+        "highestRating": 4.15,
+        "highestMovies": [
+          {
+            "title": "Gladiator",
+            "year": 2000,
+            "rating": 4.15
+          }
+        ],
+        "lowestRating": 2.38,
+        "lowestMovies": [
+          {
+            "title": "Joker: Folie à Deux",
+            "year": 2024,
+            "rating": 2.38
+          }
+        ],
+        "ratingSpread": 1.77
+      },
+      {
+        "id": "a-eddie-murphy",
+        "name": "Eddie Murphy",
+        "difficulty": "easy",
+        "notableEra": "1980s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Eddie_Murphy_by_David_Shankbone.jpg/330px-Eddie_Murphy_by_David_Shankbone.jpg",
+        "filmCount": 34,
+        "highestRating": 4.13,
+        "highestMovies": [
+          {
+            "title": "Mulan",
+            "year": 1998,
+            "rating": 4.13
+          }
+        ],
+        "lowestRating": 2.12,
+        "lowestMovies": [
+          {
+            "title": "Nutty Professor II: The Klumps",
+            "year": 2000,
+            "rating": 2.12
+          }
+        ],
+        "ratingSpread": 2.01
+      },
+      {
+        "id": "a-casey-affleck",
+        "name": "Casey Affleck",
+        "difficulty": "easy",
+        "notableEra": "1990s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg/330px-Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg",
+        "filmCount": 28,
+        "highestRating": 4.42,
+        "highestMovies": [
+          {
+            "title": "Interstellar",
+            "year": 2014,
+            "rating": 4.42
+          }
+        ],
+        "lowestRating": 2.76,
+        "lowestMovies": [
+          {
+            "title": "Tower Heist",
+            "year": 2011,
+            "rating": 2.76
+          },
+          {
+            "title": "Slingshot",
+            "year": 2024,
+            "rating": 2.76
+          }
+        ],
+        "ratingSpread": 1.66
+      },
+      {
+        "id": "a-emma-thompson",
+        "name": "Emma Thompson",
+        "difficulty": "easy",
+        "notableEra": "1980s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg",
+        "filmCount": 38,
+        "highestRating": 4.17,
+        "highestMovies": [
+          {
+            "title": "In the Name of the Father",
+            "year": 1993,
+            "rating": 4.17
+          }
+        ],
+        "lowestRating": 2.1,
+        "lowestMovies": [
+          {
+            "title": "Dolittle",
+            "year": 2020,
+            "rating": 2.1
+          }
+        ],
+        "ratingSpread": 2.07
+      }
+    ],
+    "medium": [
+      {
+        "id": "a-kevin-bacon",
+        "name": "Kevin Bacon",
+        "difficulty": "medium",
+        "notableEra": "1970s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg/330px-Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg",
+        "filmCount": 34,
+        "highestRating": 4.05,
+        "highestMovies": [
+          {
+            "title": "JFK",
+            "year": 1991,
+            "rating": 4.05
+          }
+        ],
+        "lowestRating": 1.62,
+        "lowestMovies": [
+          {
+            "title": "They/Them",
+            "year": 2022,
+            "rating": 1.62
+          }
+        ],
+        "ratingSpread": 2.43
+      },
+      {
+        "id": "a-penelope-cruz",
+        "name": "Penélope Cruz",
+        "difficulty": "medium",
+        "notableEra": "1990s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Penelope_Cruz_Venice_Film_Festival.jpg/330px-Penelope_Cruz_Venice_Film_Festival.jpg",
+        "filmCount": 30,
+        "highestRating": 4.18,
+        "highestMovies": [
+          {
+            "title": "All About My Mother",
+            "year": 1999,
+            "rating": 4.18
+          }
+        ],
+        "lowestRating": 2.21,
+        "lowestMovies": [
+          {
+            "title": "Zoolander 2",
+            "year": 2016,
+            "rating": 2.21
+          }
+        ],
+        "ratingSpread": 1.97
+      },
+      {
+        "id": "a-jennifer-garner",
+        "name": "Jennifer Garner",
+        "difficulty": "medium",
+        "notableEra": "1990s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Jennifer_Garner_-_2024_%2854106107278%29_%28cropped%29.jpg/330px-Jennifer_Garner_-_2024_%2854106107278%29_%28cropped%29.jpg",
+        "filmCount": 27,
+        "highestRating": 4.04,
+        "highestMovies": [
+          {
+            "title": "Catch Me If You Can",
+            "year": 2002,
+            "rating": 4.04
+          }
+        ],
+        "lowestRating": 1.64,
+        "lowestMovies": [
+          {
+            "title": "Elektra",
+            "year": 2005,
+            "rating": 1.64
+          }
+        ],
+        "ratingSpread": 2.4
+      },
+      {
+        "id": "a-bobby-cannavale",
+        "name": "Bobby Cannavale",
+        "difficulty": "medium",
+        "notableEra": "1990s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Bobby_Cannavale_Blue_Moon-19_%28cropped%29.jpg/330px-Bobby_Cannavale_Blue_Moon-19_%28cropped%29.jpg",
+        "filmCount": 36,
+        "highestRating": 3.91,
+        "highestMovies": [
+          {
+            "title": "The Irishman",
+            "year": 2019,
+            "rating": 3.91
+          }
+        ],
+        "lowestRating": 1.67,
+        "lowestMovies": [
+          {
+            "title": "Movie 43",
+            "year": 2013,
+            "rating": 1.67
+          }
+        ],
+        "ratingSpread": 2.24
+      },
+      {
+        "id": "a-ron-perlman",
+        "name": "Ron Perlman",
+        "difficulty": "medium",
+        "notableEra": "1980s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Ron_Perlman_2022_%28cropped%29.jpg/330px-Ron_Perlman_2022_%28cropped%29.jpg",
+        "filmCount": 34,
+        "highestRating": 4.0,
+        "highestMovies": [
+          {
+            "title": "Tangled",
+            "year": 2010,
+            "rating": 4.0
+          }
+        ],
+        "lowestRating": 1.82,
+        "lowestMovies": [
+          {
+            "title": "Police Academy: Mission to Moscow",
+            "year": 1994,
+            "rating": 1.82
+          }
+        ],
+        "ratingSpread": 2.18
+      }
+    ],
+    "hard": [
+      {
+        "id": "a-mary-elizabeth-winstead",
+        "name": "Mary Elizabeth Winstead",
+        "difficulty": "hard",
+        "notableEra": "2000s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Mary_Elizabeth_Winstead_by_Gage_Skidmore.jpg/330px-Mary_Elizabeth_Winstead_by_Gage_Skidmore.jpg",
+        "filmCount": 21,
+        "highestRating": 3.88,
+        "highestMovies": [
+          {
+            "title": "Scott Pilgrim vs. the World",
+            "year": 2010,
+            "rating": 3.88
+          }
+        ],
+        "lowestRating": 1.82,
+        "lowestMovies": [
+          {
+            "title": "A Good Day to Die Hard",
+            "year": 2013,
+            "rating": 1.82
+          }
+        ],
+        "ratingSpread": 2.06
+      },
+      {
+        "id": "a-mia-wasikowska",
+        "name": "Mia Wasikowska",
+        "difficulty": "hard",
+        "notableEra": "2000s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Mia_Wasikowska_Sundance_2026_v2.jpg/330px-Mia_Wasikowska_Sundance_2026_v2.jpg",
+        "filmCount": 22,
+        "highestRating": 3.81,
+        "highestMovies": [
+          {
+            "title": "Only Lovers Left Alive",
+            "year": 2013,
+            "rating": 3.81
+          }
+        ],
+        "lowestRating": 2.83,
+        "lowestMovies": [
+          {
+            "title": "Madame Bovary",
+            "year": 2014,
+            "rating": 2.83
+          }
+        ],
+        "ratingSpread": 0.98
+      },
+      {
+        "id": "a-martin-lawrence",
+        "name": "Martin Lawrence",
+        "difficulty": "hard",
+        "notableEra": "1980s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/MartinLawrenceHWOFJune2013.jpg/330px-MartinLawrenceHWOFJune2013.jpg",
+        "filmCount": 20,
+        "highestRating": 4.4,
+        "highestMovies": [
+          {
+            "title": "Do the Right Thing",
+            "year": 1989,
+            "rating": 4.4
+          }
+        ],
+        "lowestRating": 1.86,
+        "lowestMovies": [
+          {
+            "title": "Mindcage",
+            "year": 2022,
+            "rating": 1.86
+          }
+        ],
+        "ratingSpread": 2.54
+      },
+      {
+        "id": "a-david-cross",
+        "name": "David Cross",
+        "difficulty": "hard",
+        "notableEra": "1990s–2020s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/David_Cross_Dan_Depew_WikiPortrait.jpg/330px-David_Cross_Dan_Depew_WikiPortrait.jpg",
+        "filmCount": 28,
+        "highestRating": 4.24,
+        "highestMovies": [
+          {
+            "title": "Eternal Sunshine of the Spotless Mind",
+            "year": 2004,
+            "rating": 4.24
+          }
+        ],
+        "lowestRating": 2.09,
+        "lowestMovies": [
+          {
+            "title": "Year One",
+            "year": 2009,
+            "rating": 2.09
+          }
+        ],
+        "ratingSpread": 2.15
+      },
+      {
+        "id": "a-jean-pierre-leaud",
+        "name": "Jean-Pierre Léaud",
+        "difficulty": "hard",
+        "notableEra": "1950s–2010s",
+        "photoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Jean-Pierre_L%C3%A9aud_C%C3%A9sars.jpg/330px-Jean-Pierre_L%C3%A9aud_C%C3%A9sars.jpg",
+        "filmCount": 23,
+        "highestRating": 4.31,
+        "highestMovies": [
+          {
+            "title": "The 400 Blows",
+            "year": 1959,
+            "rating": 4.31
+          }
+        ],
+        "lowestRating": 3.23,
+        "lowestMovies": [
+          {
+            "title": "Last Tango in Paris",
+            "year": 1972,
+            "rating": 3.23
+          }
+        ],
+        "ratingSpread": 1.08
+      }
+    ]
+  }
+}
